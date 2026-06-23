@@ -1,7 +1,7 @@
 """
 app.py — Multi-Site Lead Automation Web UI
 ──────────────────────────────────────────
-Run up to 4 offers simultaneously. Each offer has its own engine thread,
+Run multiple offers simultaneously. Each offer has its own engine thread,
 log queue, stats, screenshot directory, and stop event.
 
 Open: http://localhost:5000
@@ -68,6 +68,14 @@ OFFERS: dict[str, dict] = {
         "color":         "#c084fc",
         "sheet_url_env": "SHEET_URL_SUPER_PERSONAL",
         "sheet_ws_env":  "SHEET_WS_SUPER_PERSONAL",
+    },
+    "simacash": {
+        "name":          "SimaCash",
+        "url":           "https://digipalz.trackog.net/c?oid=34&affid=442",
+        "filler":        "core.form_filler_simacash",
+        "color":         "#f472b6",
+        "sheet_url_env": "SHEET_URL_SIMACASH",
+        "sheet_ws_env":  "SHEET_WS_SIMACASH",
     },
 }
 

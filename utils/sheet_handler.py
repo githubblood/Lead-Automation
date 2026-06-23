@@ -63,7 +63,7 @@ class SheetHandler:
 
     def _open_worksheet(self):
         """Authenticate and open the configured worksheet."""
-        creds_path = os.getenv("GOOGLE_SERVICE_ACCOUNT_FILE", "credentials/service_account.json")
+        creds_path = os.getenv("GOOGLE_SERVICE_ACCOUNT_FILE", "credentials/credentials.json")
         credentials = Credentials.from_service_account_file(creds_path, scopes=_SCOPES)
         client = gspread.authorize(credentials)
         if self._sheet_url.startswith("http"):

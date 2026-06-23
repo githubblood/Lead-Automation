@@ -15,7 +15,7 @@ lead-automation/
 ├── devices_pool.py         # 17 real Android device fingerprints
 ├── proxies.txt             # One proxy per line (optional)
 ├── credentials/
-│   └── service_account.json  # Google Service Account key
+│   └── credentials.json  # Google Service Account key
 ├── utils/
 │   ├── __init__.py
 │   ├── sheet_handler.py    # Google Sheets read/write via gspread
@@ -61,7 +61,7 @@ cp .env.example .env
 1. Go to [Google Cloud Console](https://console.cloud.google.com/)
 2. Create a project → Enable **Google Sheets API** & **Google Drive API**
 3. Create a **Service Account** → Download the JSON key
-4. Save it as `credentials/service_account.json`
+4. Save it as `credentials/credentials.json`
 5. **Share your Google Sheet** with the service account email (Editor access)
 
 ### 5. Prepare your Google Sheet
@@ -144,7 +144,7 @@ python main.py
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `GOOGLE_SERVICE_ACCOUNT_FILE` | `credentials/service_account.json` | Path to SA key |
+| `GOOGLE_SERVICE_ACCOUNT_FILE` | `credentials/credentials.json` | Path to SA key |
 | `GOOGLE_SHEET_URL` | — | Sheet URL or ID |
 | `GOOGLE_SHEET_WORKSHEET` | `Sheet1` | Tab name |
 | `PROXY_SOURCE` | `file` | `file`, `env`, or `rotating` |

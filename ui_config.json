@@ -7,7 +7,7 @@
   },
   "proxy": {
     "source": "none",
-    "rotating_url": "http://tFxQm6EDdVq1B4d3:mobile;;;;@proxy.froxy.com:9000",
+    "rotating_url": "http://tFxQm6EDdVq1B4d3:mobile;us;;;@proxy.froxy.com:9000",
     "env_list": "http://user:pass@proxy1.example.com:8080,socks5://user:pass@proxy2.example.com:1080"
   },
   "scheduled_jobs": []
